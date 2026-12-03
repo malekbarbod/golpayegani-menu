@@ -1,0 +1,15 @@
+// اطلاعات نمونه منو؛ نام، توضیحات، قیمت و تصویر را می‌توانی بعداً تغییر بدهی.
+const menuData = [
+  {id:1,name:"کباب کوبیده مخصوص",category:"کباب",price:"۲۸۵٬۰۰۰",description:"دو سیخ کوبیده گوشت تازه، همراه برنج ایرانی و گوجه کبابی.",badge:"محبوب",time:"۲۵ دقیقه",image:"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"},
+  {id:2,name:"چلو جوجه زعفرانی",category:"جوجه",price:"۲۶۵٬۰۰۰",description:"جوجه‌کباب مزه‌دارشده با زعفران، کره و برنج ایرانی.",badge:"پیشنهاد ویژه",time:"۲۵ دقیقه",image:"https://images.unsplash.com/photo-1532634896-26909d0d4b8b?auto=format&fit=crop&w=900&q=80"},
+  {id:3,name:"کباب برگ",category:"کباب",price:"۴۲۰٬۰۰۰",description:"گوشت راسته گوساله، نرم و آبدار با عطر زغال.",badge:"ویژه",time:"۳۰ دقیقه",image:"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80"},
+  {id:4,name:"جوجه ترش",category:"جوجه",price:"۲۹۵٬۰۰۰",description:"جوجه طعم‌دار با سبزی معطر و چاشنی مخصوص.",badge:"",time:"۲۵ دقیقه",image:"https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=80"},
+  {id:5,name:"چلو خورشت قورمه‌سبزی",category:"غذای ایرانی",price:"۲۳۰٬۰۰۰",description:"خورشت جاافتاده با سبزی تازه، لوبیا و لیموعمانی.",badge:"اصیل ایرانی",time:"۲۰ دقیقه",image:"https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"},
+  {id:6,name:"زرشک‌پلو با مرغ",category:"غذای ایرانی",price:"۲۴۵٬۰۰۰",description:"مرغ پخته‌شده در سس مخصوص، زرشک و برنج زعفرانی.",badge:"",time:"۲۰ دقیقه",image:"https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80"},
+  {id:7,name:"ماست و خیار",category:"پیش‌غذا",price:"۶۵٬۰۰۰",description:"ماست تازه، خیار، نعناع خشک و کمی گل‌محمدی.",badge:"",time:"۵ دقیقه",image:"https://images.unsplash.com/photo-1571167530149-c1105b8bcf6f?auto=format&fit=crop&w=900&q=80"},
+  {id:8,name:"سالاد شیرازی",category:"پیش‌غذا",price:"۷۰٬۰۰۰",description:"خیار، گوجه و پیاز خردشده با آب‌لیموی تازه.",badge:"",time:"۵ دقیقه",image:"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"},
+  {id:9,name:"دوغ سنتی",category:"نوشیدنی",price:"۴۵٬۰۰۰",description:"دوغ خنک و خوش‌طعم مناسب کنار کباب.",badge:"",time:"",image:"https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=80"},
+  {id:10,name:"نوشابه",category:"نوشیدنی",price:"۳۵٬۰۰۰",description:"نوشابه قوطی یا خانواده؛ بسته به موجودی.",badge:"",time:"",image:"https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&fit=crop&w=900&q=80"},
+  {id:11,name:"چلو کباب سلطانی",category:"کباب",price:"۴۸۵٬۰۰۰",description:"ترکیب کباب برگ و کوبیده همراه برنج زعفرانی.",badge:"پیشنهاد ویژه",time:"۳۵ دقیقه",image:"https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80"},
+  {id:12,name:"بال و کتف زعفرانی",category:"جوجه",price:"۲۱۵٬۰۰۰",description:"بال و کتف مزه‌دارشده با ادویه و زعفران.",badge:"",time:"۲۵ دقیقه",image:"https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=900&q=80"}
+];

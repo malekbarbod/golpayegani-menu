@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d0e">
+  <meta name="description" content="منوی دیجیتال رستوران گلپایگانی؛ طعم اصیل کباب و غذاهای ایرانی">
+  <title>منوی رستوران گلپایگانی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="صفحه اصلی گلپایگانی">
+      <span class="brand-mark">گ</span>
+      <span class="brand-copy"><strong>گلپایگانی</strong><small>طعم اصیل ایرانی</small></span>
+    </a>
+    <a class="header-cta" href="#menu">مشاهده منو <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> تجربه‌ای از عطر و اصالت</div>
+        <h1>طعم خاطره‌انگیز<br><em>ایران</em> در هر لقمه</h1>
+        <p>از زغال سرخ و عطر زعفران تا برنج ایرانی؛ با طعمی که به یاد می‌ماند.</p>
+        <a class="primary-button" href="#menu">ورود به منوی غذا <span>←</span></a>
+        <div class="hero-note"><span class="note-dot"></span> تازه، خوش‌عطر و باکیفیت</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-ring"></div>
+        <div class="hero-image-wrap">
+          <img src="pic/images.jpg" alt="کباب گریل‌شده با سبزیجات">
+          <div class="image-glass-tag"><span>✦</span> مزه اصالت</div>
+        </div>
+        <div class="floating-label"><small>پیشنهاد ویژه</small><strong>کباب زعفرانی</strong></div>
+      </div>
+      <div class="hero-watermark">GOLPAYEGANI</div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> انتخابی برای هر سلیقه</div>
+          <h2>منوی <em>گلپایگانی</em></h2>
+          <p>غذای دلخواهت رو پیدا کن و با خیال راحت انتخاب کن.</p>
+        </div>
+        <div class="menu-count"><strong id="food-count">۰</strong><span>آیتم خوشمزه</span></div>
+      </div>
+
+      <div class="menu-toolbar">
+        <label class="search-box">
+          <span class="search-icon">⌕</span>
+          <input id="search-input" type="search" placeholder="نام غذا رو جستجو کن..." autocomplete="off">
+          <kbd>جستجو</kbd>
+        </label>
+        <div class="category-list" id="category-list" aria-label="دسته‌بندی غذاها"></div>
+      </div>
+
+      <div class="featured-strip">
+        <div class="featured-icon">✦</div>
+        <div><strong>پیشنهاد گلپایگانی</strong><span>طعم‌هایی که ارزش امتحان کردن دارن</span></div>
+        <span class="featured-spark">✧</span>
+      </div>
+
+      <div class="food-grid" id="food-grid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="empty-state">
+        <span>⌕</span><strong>غذایی پیدا نشد</strong><p>عبارت جستجو یا دسته‌بندی رو تغییر بده.</p>
+      </div>
+    </section>
+
+    <section class="quality-section">
+      <div class="quality-card glass-panel">
+        <span class="quality-symbol">❖</span>
+        <div><strong>عطر زعفران ایرانی</strong><p>جزئی از طعم اصیل سفره ایرانی</p></div>
+      </div>
+      <div class="quality-card glass-panel">
+        <span class="quality-symbol">♨</span>
+        <div><strong>تازه و خوش‌طعم</strong><p>برای لذت بردن از هر وعده</p></div>
+      </div>
+      <div class="quality-card glass-panel">
+        <span class="quality-symbol">✧</span>
+        <div><strong>میزبان انتخاب شما</strong><p>تنوعی از کباب تا غذاهای ایرانی</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark">گ</span><strong>رستوران گلپایگانی</strong></div>
+    <p>طعم اصیل ایرانی، به‌یادماندنی و دوست‌داشتنی</p>
+    <span class="footer-line"></span>
+    <small>© تمامی حقوق برای رستوران گلپایگانی محفوظ است.</small>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
